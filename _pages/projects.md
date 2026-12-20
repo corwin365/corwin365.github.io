@@ -130,6 +130,8 @@ Drivers and Impacts of Ionospheric Variability with EISCAT-3D (DRIIVE) investiga
 
 ---
 
+## Earlier projects
+
 ### Gravity Wave Impacts, from Short to Long Timescales
 
 *Understanding how small atmospheric waves influence weather and climate across timescales.*<br />
@@ -152,8 +154,6 @@ Drivers and Impacts of Ionospheric Variability with EISCAT-3D (DRIIVE) investiga
 This project continued my Royal Society University Research Fellowship (see below), investigating how atmospheric gravity waves influence circulation and variability over timescales ranging from individual weather events to long-term climate variations. Building on advances in satellite measurement and three-dimensional wave analysis, the research explored the global distribution and impacts of gravity waves, their interactions with larger-scale atmospheric processes, and their representation in numerical models. The fellowship supported the development of new observational methods and their application to fundamental questions in atmospheric dynamics.
 
 ---
-
-## Earlier projects
 
 ### MesoS2D
 
